@@ -1003,7 +1003,8 @@ const data = {
         "セブンイレブン品川豊町6丁目店"
       ],
       "世田谷区": [
-        "ファミリーマート世田谷等々力通り店"
+        "ファミリーマート世田谷等々力通り店",
+        "セブン・イレブン世田谷松原駅前店（世田谷区赤堤2-43-10）"
       ],
       "大田区": [
         "公式ホームページをご確認ください。<a href='https://www.city.ota.tokyo.jp/seikatsu/hoken/iryokikan_hoka/aed/setchi-kyoutei_20200116.html' target='_blank'>大田区AED設置施設一覧</a>"
